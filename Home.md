@@ -4,4 +4,4 @@
 ###Week 1 (October 13-19, 2016)
 
 - Decided User Name.
-- 
+ 
