@@ -8,3 +8,4 @@
 ## Important Tasks
 
 - Learn JAVA for Android Studio 
+- Design PLAN for the website and app
