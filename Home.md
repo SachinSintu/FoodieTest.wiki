@@ -5,3 +5,6 @@
 
 - Decided User Name.
  
+## Important Tasks
+
+- Learn JAVA for Android Studio 
